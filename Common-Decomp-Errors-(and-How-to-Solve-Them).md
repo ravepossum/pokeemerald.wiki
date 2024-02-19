@@ -2,7 +2,7 @@
 # Intro
 This page will discuss some common errors that occur when working on the pokeemerald decomp. I'll dissect the meaning and explain the ways in which they're typically addressed.
 
-# Symbol Undeclared
+# Identifier Undeclared
 
 ## Example
 ```
