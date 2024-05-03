@@ -33,6 +33,7 @@ Then sort out any merge conflicts and commit the merge.
     - showing stat grades
     - Decapitalization
 - I plan to continue to work on this to add a few more things like a friendship display, support for longer move descriptions, and support for displaying hidden power.
+- Please reach out to me on discord @ravepossum if you find any bugs.
 - Credits:
     - Againsts (tiles)
     - Sphericalice (grade sprites)
