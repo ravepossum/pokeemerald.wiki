@@ -30,18 +30,20 @@ Then sort out any merge conflicts and commit the merge.
     - Nature colors and arrows
     - PSS icons
     - Showing IV/EVs
-    - showing stat grades
+    - Showing stat grades
     - Decapitalization
+    - Showing an icon to indicate friendship level
 - I plan to continue to work on this to add a few more things like a friendship display, support for longer move descriptions, and support for displaying hidden power.
 - Please reach out to me on discord @ravepossum if you find any bugs.
 - Credits:
     - Againsts (tiles)
     - Sphericalice (grade sprites)
     - Vexx (auto-format code)
-    - buffelsaft (IV/EV code)
-    - dizzyegg (nature color code)
-    - zeturic (wrapping summary screen)
-    - greenphx9 (referencing code in their pokefirered version)
+    - Buffelsaft (IV/EV code)
+    - Dizzyegg (nature color code)
+    - Zeturic (wrapping summary screen)
+    - Greenphx9 (referencing code in their pokefirered version)
+    - Skeli (graphic for heart indicator based on Unbound's)
 
 ## bsbob_map_popups
 
