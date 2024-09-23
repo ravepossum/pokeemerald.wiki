@@ -16,6 +16,8 @@ Then sort out any merge conflicts and commit the merge.
 
 ## bw_summary_screen
 
+*TODO: update gifs for vanilla V2*
+
 ![bwsummaryscreendemo1](https://github.com/ravepossum/pokeemerald-expansion/assets/145081120/465da9f0-d3c9-454a-999b-4d136e514536)
 ![bwsummaryscreendemo2](https://github.com/ravepossum/pokeemerald-expansion/assets/145081120/08a00b47-5f55-4867-9002-943d83aefff2)
 ![bwsummaryscreendemo3](https://github.com/ravepossum/pokeemerald-expansion/assets/145081120/c6d84b79-1269-4fff-9235-2381c4a27b89)  
@@ -33,7 +35,12 @@ Then sort out any merge conflicts and commit the merge.
     - Showing stat grades
     - Decapitalization
     - Showing an icon to indicate friendship level
-- I plan to continue to work on this to add a few more things like a friendship display, support for longer move descriptions, and support for displaying hidden power.
+    - Scrolling animated background
+    - Alpha blending UI
+    - Mon idle animations
+    - Mon shadows
+- I plan to continue to work on this to add a few more things like support for longer move descriptions and support for displaying hidden power.
+- I have refactored the graphics and this is now a "V2" of sorts. If you prefer the old look, it still exists under the `bw_summary_screen_old` branch. This is the only branch I will support going forward.
 - Please reach out to me on discord @ravepossum if you find any bugs.
 - Credits:
     - Againsts (tiles)
