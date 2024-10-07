@@ -16,12 +16,9 @@ Then sort out any merge conflicts and commit the merge.
 
 ## bw_summary_screen
 
-*TODO: update gifs for vanilla V2*
-
-![bwsummaryscreendemo1](https://github.com/ravepossum/pokeemerald-expansion/assets/145081120/465da9f0-d3c9-454a-999b-4d136e514536)
-![bwsummaryscreendemo2](https://github.com/ravepossum/pokeemerald-expansion/assets/145081120/08a00b47-5f55-4867-9002-943d83aefff2)
-![bwsummaryscreendemo3](https://github.com/ravepossum/pokeemerald-expansion/assets/145081120/c6d84b79-1269-4fff-9235-2381c4a27b89)  
-*(these gifs are from the expansion version, the actual branch does not have any expansion-related changes)*
+![vanilla1](https://github.com/user-attachments/assets/0ea7c4f0-797e-4d72-9d6a-9f42e10774e5)
+![vanilla2](https://github.com/user-attachments/assets/4c65d3e4-9c13-4368-b5f5-9d83b412927b)
+![vanilla3](https://github.com/user-attachments/assets/4882a472-728a-4cdd-a6ee-b7eb72d6cd5d)
 
 - **Please credit myself and the other creators credited if you use this.**
 - This is only for vanilla pokeemerald - [please go here for the pokeemerald-expansion version.](https://github.com/ravepossum/pokeemerald-expansion/tree/bw_summary_screen_expansion)
