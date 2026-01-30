@@ -52,6 +52,8 @@ Then sort out any merge conflicts and commit the merge.
 
 ## bsbob_map_popups
 
+<img width="240" height="160" alt="image" src="https://github.com/user-attachments/assets/d8ba5693-d907-4f8b-9914-d50d3b0d89cf" />
+
 - This is a port of BSBob's map pop-ups from [Vanadium Version](https://github.com/nielsmittertreiner/pokeemerald/tree/vanadium). If you pull this, please credit him.
 - `map_name_popup.h` has configs for alpha blending the pop-ups as well as displaying 24 hour time on the clock.
 - You can easily add additional pop-up themes by doing the following:
@@ -61,7 +63,6 @@ Then sort out any merge conflicts and commit the merge.
     4. Finally, add your theme to the `switch` statement in `LoadMapNamePopUpWindowBgs(void)`.
     5. Now just assign your theme to any map section you want it to be used for.
 
-![bsbob_map_popup.gif](bsbob_map_popup.gif)
 
 ## expansion_flags_fix
 
